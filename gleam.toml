@@ -1,0 +1,5 @@
+name = "prebuild"
+version = "0.0.0"
+
+[dependencies]
+sqlight = "~> 0.14"
